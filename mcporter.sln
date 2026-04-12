@@ -1,0 +1,44 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".tmp", ".tmp", "{8171D0AE-4262-3EAB-52BD-BB021CE126C4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CLI-Anything-shallow", "CLI-Anything-shallow", "{63DB6311-02AB-7DB9-ADCF-E042758834FD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "slay_the_spire_ii", "slay_the_spire_ii", "{E165CB95-B8F8-C266-92F5-64150F0C0B48}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "agent-harness", "agent-harness", "{8CEBD8B9-59C0-FB4F-0C2A-A53795921A3E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "bridge", "bridge", "{31536533-5C8B-95BD-24D1-F8890066535B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "plugin", "plugin", "{8382B057-3161-BDD1-8A29-3C51B7AEB522}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "STS2_Bridge", ".tmp\CLI-Anything-shallow\slay_the_spire_ii\agent-harness\bridge\plugin\STS2_Bridge.csproj", "{E64656FC-B25E-EA73-F6E4-272EBE733527}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E64656FC-B25E-EA73-F6E4-272EBE733527}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E64656FC-B25E-EA73-F6E4-272EBE733527}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E64656FC-B25E-EA73-F6E4-272EBE733527}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E64656FC-B25E-EA73-F6E4-272EBE733527}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{63DB6311-02AB-7DB9-ADCF-E042758834FD} = {8171D0AE-4262-3EAB-52BD-BB021CE126C4}
+		{E165CB95-B8F8-C266-92F5-64150F0C0B48} = {63DB6311-02AB-7DB9-ADCF-E042758834FD}
+		{8CEBD8B9-59C0-FB4F-0C2A-A53795921A3E} = {E165CB95-B8F8-C266-92F5-64150F0C0B48}
+		{31536533-5C8B-95BD-24D1-F8890066535B} = {8CEBD8B9-59C0-FB4F-0C2A-A53795921A3E}
+		{8382B057-3161-BDD1-8A29-3C51B7AEB522} = {31536533-5C8B-95BD-24D1-F8890066535B}
+		{E64656FC-B25E-EA73-F6E4-272EBE733527} = {8382B057-3161-BDD1-8A29-3C51B7AEB522}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6CB8D384-FD27-4691-AC39-4AFF9270C84E}
+	EndGlobalSection
+EndGlobal
